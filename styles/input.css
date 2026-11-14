@@ -201,7 +201,7 @@
       justify-self: center;
       width: calc(50% - 0.5rem);
     }
-    #gallery-container > :last-child {
+    #gallery-container > :last-child:nth-child(odd) {
       grid-column: 1 / -1;
       justify-self: center;
       width: calc(50% - 0.5rem);
@@ -211,7 +211,7 @@
         grid-column: auto;
         width: auto;
       }
-      #gallery-container > :last-child {
+      #gallery-container > :last-child:nth-child(odd) {
         grid-column: auto;
         width: auto;
       }
