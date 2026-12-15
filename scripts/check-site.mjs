@@ -61,7 +61,7 @@ assert.equal(business.telephone, '+16047913422');
 assert.equal(business.address.addressLocality, 'Chilliwack');
 assert.equal(business.areaServed.length, 6);
 assert(!business.aggregateRating && !business.review, 'Do not fabricate reviews');
-assert(!business.openingHours && !business.openingHoursSpecification, 'Do not invent opening hours');
+assert.equal(business.openingHoursSpecification.opens, '09:00'); assert.equal(business.openingHoursSpecification.closes, '17:00'); assert.deepEqual(business.openingHoursSpecification.dayOfWeek, ['Monday','Tuesday','Wednesday','Thursday','Friday']);
 for (const offer of business.hasOfferCatalog.itemListElement) {
   const service = offer.itemOffered;
   const url = new URL(service.url);
@@ -93,4 +93,4 @@ assert(existsSync('assets/site.css'), 'Run npm run build before checking');
 for (const [, font] of read('assets/site.css').matchAll(/url\(["']?(\.\/fonts\/[^)"']+)/g)) {
   assert(existsSync(`assets/${font}`), `Missing font ${font}`);
 }
-console.log(`SEO checks passed: metadata, ${checkedAssets} local links/assets, responsive images, 9 indexable pages, 7 services, 6 cities, structured data, robots and sitemap.`);
+console.log(`SEO checks passed: metadata, ${checkedAssets} local links/assets, responsive images, 11 indexable pages, 9 services, 6 cities, structured data, robots and sitemap.`);
