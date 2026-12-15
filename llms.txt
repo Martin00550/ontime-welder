@@ -7,6 +7,7 @@
 - Email: on-timewelding@hotmail.com
 - Address: 8594 Broadway Ave, Chilliwack, BC, Canada
 - Service area: Chilliwack, Abbotsford, Langley, Surrey, Vancouver and Coquitlam, BC
+- Opening hours: Monday–Friday 9:00 AM–5:00 PM; Saturday–Sunday closed
 
 ## Pages
 - [Welding services](https://www.ontimeweldingservices.com/#services): Stick, MIG, flux core and aluminum welding; gates, railings, equipment repairs and custom metal fabrication.
@@ -16,7 +17,7 @@
 - [Request an estimate](https://www.ontimeweldingservices.com/#contact): Contact information for a free, no-obligation estimate.
 - [Privacy and browser storage](https://www.ontimeweldingservices.com/cookies): Browser preference storage and external links.
 
-The website is the source of truth. No ratings, certifications, prices or opening hours are asserted here.
+The website is the source of truth. No ratings, certifications or prices are asserted here.
 
 ## Service pages
 - [All services](https://www.ontimeweldingservices.com/services)
@@ -27,3 +28,5 @@ The website is the source of truth. No ratings, certifications, prices or openin
 - [Gates, Railings & Fencing](https://www.ontimeweldingservices.com/gates-railings-fencing): Custom metal gates, handrails, fencing, and window or door covers in Chilliwack. Discuss dimensions and design with On-Time Welding Services.
 - [Stick Welding](https://www.ontimeweldingservices.com/stick-welding): Stick welding in Chilliwack for machinery, tools and steel repair enquiries. Discuss your material, damage and site requirements for a free estimate.
 - [MIG & Flux Core Welding](https://www.ontimeweldingservices.com/mig-flux-core-welding): MIG and flux core welding in Chilliwack for metal fabrication, production work and repair enquiries. Call On-Time Welding Services for a free estimate.
+- [Mobile Welding in Abbotsford](https://www.ontimeweldingservices.com/mobile-welding-abbotsford): Mobile welding, equipment repair, aluminum welding, gates and railings in Abbotsford, served from the Chilliwack base.
+- [Mobile Welding in Langley](https://www.ontimeweldingservices.com/mobile-welding-langley): Mobile welding, equipment repair, aluminum welding, gates and railings in Langley, served from the Chilliwack base.
